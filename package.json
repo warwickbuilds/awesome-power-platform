@@ -1,0 +1,31 @@
+{
+  "name": "awesome-power-platform",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "list-page": "node scripts/build-list-page.mjs",
+    "prestart": "npm run list-page",
+    "start": "docusaurus start",
+    "prebuild": "npm run list-page",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve",
+    "clear": "docusaurus clear"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/faster": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@easyops-cn/docusaurus-search-local": "0.55.3",
+    "@mdx-js/react": "^3.1.1",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "browserslist": {
+    "production": [">0.5%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

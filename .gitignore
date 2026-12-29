@@ -1,0 +1,6 @@
+node_modules/
+build/
+.docusaurus/
+.DS_Store
+# Built from readme.md by scripts/build-list-page.mjs
+docs/awesome-list.md
