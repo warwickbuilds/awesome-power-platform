@@ -22,7 +22,7 @@ sidebar_position: 3
 - Set `Configure run after` on every critical action - the default ("succeeded only") hides failures silently
 - Avoid `Apply to each` nesting beyond 2 levels - performance degrades significantly; restructure with `Select` + `Filter array`
 - Use **solution-aware flows** from the start if you ever need to move between environments
-- Run history is kept for 28 days by default. For solution flows, an admin can [change how long it stays in Dataverse](https://learn.microsoft.com/en-us/power-automate/dataverse/cloud-flow-run-metadata). Export it if you need a longer audit trail
+- Runs are [kept for 30 days](https://learn.microsoft.com/en-us/power-automate/limits-and-config). Solution flows also store run history in Dataverse, for [28 days unless an admin changes it](https://learn.microsoft.com/en-us/power-automate/dataverse/cloud-flow-run-metadata). Export it if you need a longer audit trail
 
 ## Error Handling Pattern
 

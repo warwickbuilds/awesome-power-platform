@@ -44,7 +44,7 @@ Alongside the list there are [guides](docs/guides), [articles](articles) and [no
 
 ### Component Framework (PCF)
 
-- [PCF community resources](https://learn.microsoft.com/en-us/powerapps/developer/component-framework/community-resources) - Microsoft's list of community tools, posts and videos for code components.
+- [PCF community resources](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/community-resources) - Microsoft's list of community tools, posts and videos for code components.
 - [PCF Gallery](https://pcf.gallery/) - Searchable directory of community-built controls.
 
 ## Power Automate
@@ -56,10 +56,11 @@ Alongside the list there are [guides](docs/guides), [articles](articles) and [no
 
 ## Copilot Studio and AI
 
-- [AI Builder documentation](https://learn.microsoft.com/en-us/ai-builder/) - Add AI models and prompts to apps and flows.
+- [AI Builder documentation](https://learn.microsoft.com/en-us/ai-builder/) - Add AI models and prompts to apps and flows. New customers pay with Copilot Credits.
 - [Copilot in Power Platform](https://learn.microsoft.com/en-us/power-platform/copilot) - Overview of copilots and generative AI features across the products.
 - [Copilot Studio documentation](https://learn.microsoft.com/en-us/microsoft-copilot-studio/) - Official documentation for building agents.
-- [Copilot Studio quickstart](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started) - Create, test and publish a first agent.
+- [Copilot Studio harnesses](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview) - Choosing which kind of agent to build before you start.
+- [Copilot Studio quickstart](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started) - Create, test and publish a first agent with the standard harness.
 
 ## Power Pages
 
@@ -110,6 +111,7 @@ Alongside the list there are [guides](docs/guides), [articles](articles) and [no
 
 - [Administration documentation](https://learn.microsoft.com/en-us/power-platform/admin/) - Managing environments, security, capacity and policies.
 - [CoE Starter Kit](https://learn.microsoft.com/en-us/power-platform/guidance/coe/starter-kit) - Governance kit that is no longer actively maintained. See the [guide to what replaces it](docs/guides/center-of-excellence-starter-kit.md).
+- [Important changes and deprecations](https://learn.microsoft.com/en-us/power-platform/important-changes-coming) - What Microsoft is retiring, and when.
 - [Licensing guidance](https://www.microsoft.com/licensing/guidance/Power-Platform) - Microsoft's detailed guide to plans, add-ons and included use rights.
 - [Licensing overview](https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus) - How Power Platform products are licensed.
 - [Power Platform inventory](https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory) - Tenant-wide view of apps, flows and agents.
@@ -133,7 +135,7 @@ SharePoint, Azure and migration tools that often sit alongside Power Platform.
 
 ## Learning
 
-- [Power Apps Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan) - Developer environments for building and testing.
+- [Power Apps Developer Plan](https://learn.microsoft.com/en-us/power-platform/developer/plan) - Being wound down: signing up no longer creates an environment, and unmanaged developer environments are deleted from 15 January 2027.
 - [Power Platform fundamentals](https://learn.microsoft.com/en-us/training/paths/pl-900-power-platform-fundamentals/) - Microsoft Learn path covering the basics.
 - [Power Platform Fundamentals certification (PL-900)](https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/) - Entry-level Microsoft certification.
 
