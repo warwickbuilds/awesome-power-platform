@@ -12,6 +12,7 @@ from that file, so it is the only place you need to edit.
 - Use this format: `- [Name](https://example.com) - Short description.`
 - Put it in the section that fits best, in alphabetical order.
 - Search the list first so the same link isn't added twice.
+- Only add resources that anyone can open and that are still maintained.
 - Say what the resource is, not how good it is. End with a full stop.
 - If you add a section, add it to **Contents** too.
 
